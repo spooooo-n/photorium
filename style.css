@@ -1,0 +1,80 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.bg {
+    display: block;
+    width: 100%;
+    height: max(140vh, calc(100vw * 1905 / 2160));
+    object-fit: cover;
+}
+
+.fishlayer {
+    position: fixed;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    width: min(100vw, calc(100vh * 2710 / 1853));
+    aspect-ratio: 2710 / 1853;
+}
+
+.fish {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    left: 0;
+    top: 0;
+    pointer-events: none;
+}
+
+.piece {
+    position: absolute;
+    display: block;
+    border: none;
+    padding: 0;
+    background: transparent;
+    cursor: pointer;
+}
+
+.piece:hover,
+.piece:focus-visible {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+.p1 {
+    left: 76%;
+    top: 9.3%;
+    width: 20%;
+    height: 19%;
+}
+
+
+.p4 {
+    left: 19.3%;
+    top: 26%;
+    width: 8.7%;
+    height: 10.5%;
+}
+
+.p3 {
+    left: 75.5%;
+    top: 63.2%;
+    width: 10.2%;
+    height: 9%;
+}
+
+.p2 {
+    left: 9.8%;
+    top: 68.7%;
+    width: 4.5%;
+    height: 2%;
+}
+
+.p5 {
+    left: 32.9%;
+    top: 87%;
+    width: 6.6%;
+    height: 4.5%;
+}
